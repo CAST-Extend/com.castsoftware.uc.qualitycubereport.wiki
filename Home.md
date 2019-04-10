@@ -81,6 +81,8 @@ N/A
 - The quality rules health factors or technical criteria are not extracted in this version
 <a name="rn"></a>
 # Release Notes
+## Version 1.0.3
+* Added for each quality rule a URL pointing to the rule documentation, example : https://technologies.castsoftware.com/rules?s=554|qualityrules|554 
 ## Version 1.0.2
 * Initial version published
 
