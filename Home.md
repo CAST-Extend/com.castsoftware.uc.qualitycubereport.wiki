@@ -46,14 +46,17 @@ Once registered, you need to configure the batch file before running the extract
 <a name="operation"></a>
 # Operation instructions
 Requires a Python runtime 3.4
-Run the batch file corresponding to the option you want (last version or all versions, level of details expected)
+Run the batch file corresponding to the option you want (last version or all versions, level of details expected : Simple, Intermediate or Full)
 
 <a name="expect"></a>
 # What results can you expect?
 1 CSV file containing the list of quality rules for CAST AIP plateform selected   
-+ the list of quality rules for all extensions,     
-either for all versions available or for last version only, including or not the quality rules additional information (if the option is selected).
++ the list of quality rules for all extensions  
 Open the CSV file generated in the current folder
+
+Data extracted : 
+- Platform/Extension : name, title, version
+- Quality rule : id, name, critical, maxWeight, HTTP link to technologies.castsoftware.com (portal or Rest API), status, technlogies, business criteria, technical criteria, thresholds, parameters & documentation (rationale, remediation...) 
 
 <a name="links"></a>
 ## Links
@@ -68,9 +71,14 @@ N/A
 
 <a name="limitations"></a>
 # Limitations and potential enhancements
-- Quality rules weights,thresholds & parameters are not extracted
+- Some data like the business criteria, technical criteria, ... are only available for the last version (limitation coming the Rest API)
+- Quality rules weight & critical contribution to technical criteria are not yet extracted 
 <a name="rn"></a>
 # Release Notes
+## Version 1.1.1
+Added the extension title
+Added the quality rule maxWeight and status in the Intermediate detailLevel 
+Added a Full detailLevel with more information, including the extension Rules CRC, extension Metamodel CRC & quality rule parameter names, documentation, thresholds values and parameter names
 ## Version 1.1.0
 Extraction of the business criteria and technical criteria, for the latest version only
 Extension now implemented in python
