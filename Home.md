@@ -78,7 +78,9 @@ N/A
 ## Version 1.1.1
 Added the extension title
 Added the quality rule maxWeight and status in the Intermediate detailLevel 
-Added a Full detailLevel with more information, including the extension Rules CRC, extension Metamodel CRC & quality rule parameter names, documentation, thresholds values and parameter names
+Added a Full detailLevel with more information, including the extension Rules CRC, extension Metamodel CRC & quality rule parameter names, documentation, rationale, remediation, total, associated value name, thresholds values and parameter names
+Add also in the Full detailLevel the technical criterion contribution weight and critical contribution
+Fill the maxWeight in some cases when it was empty
 ## Version 1.1.0
 Extraction of the business criteria and technical criteria, for the latest version only
 Extension now implemented in python
