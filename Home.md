@@ -74,6 +74,8 @@ N/A
 - Some data like the business criteria, technical criteria, ... are only available for the last version (limitation coming the Rest API)  
 <a name="rn"></a>
 # Release Notes
+## Version 1.1.2
+Change the quality standards separator for better lisibility  
 ## Version 1.1.1
 Added the extension title  
 Added the quality rule maxWeight and status in the Intermediate detailLevel   
@@ -87,4 +89,3 @@ Extension now implemented in python
 * Added for each quality rule a URL pointing to the rule documentation, example : https://technologies.castsoftware.com/rules?s=554|qualityrules|554 
 ## Version 1.0.2
 * Initial version published
-
