@@ -56,7 +56,7 @@ Open the CSV file generated in the current folder
 
 Data extracted :  
 - Platform/Extension : name, title, version  
-- Quality rule : id, name, critical, maxWeight, HTTP link to technologies.castsoftware.com (portal or Rest API), status, technlogies, business criteria, technical criteria, thresholds, parameters & documentation (rationale, remediation...) 
+- Quality rule : id, name, critical, maxWeight, HTTP link to technologies.castsoftware.com (portal or Rest API), status, technologies, business criteria, technical criteria, Quality standards (CWE, ...), thresholds, parameters & documentation (rationale, remediation...) 
 
 <a name="links"></a>
 ## Links
