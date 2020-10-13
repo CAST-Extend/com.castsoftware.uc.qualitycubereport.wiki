@@ -45,7 +45,7 @@ Once registered, you need to configure the batch file before running the extract
 
 <a name="operation"></a>
 # Operation instructions
-Requires a Python runtime 3.4
+Requires a Python runtime 3.4  
 Run the batch file corresponding to the option you want (last version or all versions, level of details expected : Simple, Intermediate or Full)
 
 <a name="expect"></a>
