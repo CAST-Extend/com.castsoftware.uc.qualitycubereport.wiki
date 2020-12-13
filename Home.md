@@ -45,7 +45,7 @@ Once registered, you need to configure the batch file before running the extract
 
 <a name="operation"></a>
 # Operation instructions
-Requires a Python runtime 3.4  
+Requires a Python runtime 3.4
 Run the batch file corresponding to the option you want (last version or all versions, level of details expected : Simple, Intermediate or Full)
 
 <a name="expect"></a>
@@ -74,6 +74,8 @@ N/A
 - Some data like the business criteria, technical criteria, ... are only available for the last version (limitation coming the Rest API)  
 <a name="rn"></a>
 # Release Notes
+## Version 1.1.3
+The output folder is in the current folder by default  
 ## Version 1.1.2
 Change the quality standards separator for better lisibility  
 ## Version 1.1.1
