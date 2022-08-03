@@ -56,7 +56,12 @@ Open the CSV file generated in the current folder
 
 Data extracted :  
 - Platform/Extension : name, title, version  
-- Quality rule : id, name, critical, maxWeight, HTTP link to technologies.castsoftware.com (portal or Rest API), status, technologies, business criteria, technical criteria, Quality standards (CWE, ...), thresholds, parameters & documentation (rationale, remediation...) 
+- Quality rule : id, name, critical, severity, maxWeight, HTTP link to technologies.castsoftware.com (portal or Rest API), status, technologies, business criteria, technical criteria, Quality standards (CWE, ...), thresholds, parameters & documentation (rationale, remediation...)  
+
+Starting AIP 8.3.40  
+When severity = 30 : rule is top critical  
+When severity = 20 : rule is no more critical (if it was critical)  
+When severity = 10 : rule weigth is 1  
 
 <a name="links"></a>
 ## Links
@@ -73,7 +78,10 @@ N/A
 # Limitations and potential enhancements
 - Some data like the business criteria, technical criteria, ... are only available for the last version (limitation coming the Rest API)  
 <a name="rn"></a>
+
 # Release Notes
+## Version 1.1.4
+Added the extraction of the severity  
 ## Version 1.1.3
 The output folder is in the current folder by default  
 ## Version 1.1.2
