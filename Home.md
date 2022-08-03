@@ -81,7 +81,7 @@ N/A
 
 # Release Notes
 ## Version 1.1.4
-Added the extraction of the severity  
+Added the extraction of the severity to be able to identify Top priority rule (severity = 30)     
 ## Version 1.1.3
 The output folder is in the current folder by default  
 ## Version 1.1.2
